@@ -41,3 +41,7 @@ yarn-error.log*
 next-env.d.ts
 
 .vercel
+
+# google-maps-scraper (local build + output)
+/scripts/gmaps-scraper/.cache/
+/scripts/gmaps-scraper/output/
